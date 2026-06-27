@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twende Roam - East Africa Combo Trips</title>
+    <meta name="description" content="East Africa combo travel experiences — Mombasa+Zanzibar, Zanzibar+Kigali, Gisenyi+Mombasa beach & safari packages.">
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌍 Twende Roam</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <div class="switcher-group">
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="langDropdownBtn" data-bs-toggle="dropdown">
+                            <span class="lang-flag">🇬🇧</span><span class="lang-name">English</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-lang="en"><span class="item-flag">🇬🇧</span><span class="item-label">English</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="sw"><span class="item-flag">🇰🇪</span><span class="item-label">Kiswahili</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="rw"><span class="item-flag">🇷🇼</span><span class="item-label">Kinyarwanda</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="fr"><span class="item-flag">🇫🇷</span><span class="item-label">Français</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="de"><span class="item-flag">🇩🇪</span><span class="item-label">Deutsch</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="it"><span class="item-flag">🇮🇹</span><span class="item-label">Italiano</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="es"><span class="item-flag">🇪🇸</span><span class="item-label">Español</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="pt"><span class="item-flag">🇧🇷</span><span class="item-label">Português</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ru"><span class="item-flag">🇷🇺</span><span class="item-label">Русский</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ar"><span class="item-flag">🇸🇦</span><span class="item-label">العربية</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="zh"><span class="item-flag">🇨🇳</span><span class="item-label">中文</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="currencyDropdownBtn" data-bs-toggle="dropdown">
+                            💱 <span class="currency-code">USD</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-currency="USD"><span class="item-flag">🇺🇸</span><span class="item-label">USD — US Dollar</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="EUR"><span class="item-flag">🇪🇺</span><span class="item-label">EUR — Euro</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="GBP"><span class="item-flag">🇬🇧</span><span class="item-label">GBP — British Pound</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="KES"><span class="item-flag">🇰🇪</span><span class="item-label">KES — Kenyan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="RWF"><span class="item-flag">🇷🇼</span><span class="item-label">RWF — Rwandan Franc</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="UGX"><span class="item-flag">🇺🇬</span><span class="item-label">UGX — Ugandan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="TZS"><span class="item-flag">🇹🇿</span><span class="item-label">TZS — Tanzanian Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="ZAR"><span class="item-flag">🇿🇦</span><span class="item-label">ZAR — South African Rand</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/zanzibar.jpg');">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1 data-i18n="combo_heading">East Africa Combo Experiences</h1>
+            <p data-i18n="combo_sub">The best of beach + safari + culture — bundled into one seamless journey</p>
+        </div>
+    </section>
+
+    <!-- Combos Section -->
+    <section class="combos-section">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- COMBO 1: Mombasa + Zanzibar -->
+                <div class="col-12 col-lg-4">
+                    <div class="combo-card">
+                        <div class="combo-card-banner" style="background-image: url('images/kenya.jpg');">
+                            <div class="combo-card-banner-overlay"></div>
+                            <div class="combo-card-flags">🇰🇪 + 🇹🇿</div>
+                        </div>
+                        <div class="combo-card-body">
+                            <h3 class="combo-card-title" data-i18n="combo_mombasa_zanzibar">Mombasa + Zanzibar</h3>
+                            <p class="combo-card-desc">
+                                Kenya's vibrant coast meets Tanzania's spice island paradise. From the ancient fort of Mombasa's Old Town to the white sands of Nungwi — the ultimate East African beach combo.
+                            </p>
+                            <div class="combo-tags">
+                                <span class="combo-tag" data-i18n="combo_tag_beach">🏖️ Beach Life</span>
+                                <span class="combo-tag">🌊 Snorkeling</span>
+                                <span class="combo-tag" data-i18n="combo_tag_culture">🏛️ Culture</span>
+                                <span class="combo-tag">🍛 Swahili Food</span>
+                            </div>
+                            <ul class="combo-itinerary">
+                                <li><span class="combo-day-badge">Day 1–2</span> Arrive Mombasa — Fort Jesus, Old Town, Nyali Beach</li>
+                                <li><span class="combo-day-badge">Day 3</span> Diani Beach — water sports, sunset dhow cruise</li>
+                                <li><span class="combo-day-badge">Day 4</span> Ferry to Zanzibar — Stone Town exploration</li>
+                                <li><span class="combo-day-badge">Day 5–6</span> Nungwi Beach — snorkeling, spice tour, relaxation</li>
+                                <li><span class="combo-day-badge">Day 7</span> Depart from Zanzibar</li>
+                            </ul>
+                            <div class="combo-price-row">
+                                <div>
+                                    <div class="combo-price-amount" data-price="890">$890</div>
+                                    <div class="combo-price-label" data-i18n="pkg_per">per person sharing</div>
+                                </div>
+                                <a href="contact.html?combo=mombasa-zanzibar" class="btn-combo" data-i18n="pkg_book">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COMBO 2: Zanzibar + Kigali -->
+                <div class="col-12 col-lg-4">
+                    <div class="combo-card">
+                        <div class="combo-card-banner" style="background-image: url('images/zanzibar.jpg');">
+                            <div class="combo-card-banner-overlay"></div>
+                            <div class="combo-card-flags">🇹🇿 + 🇷🇼</div>
+                        </div>
+                        <div class="combo-card-body">
+                            <h3 class="combo-card-title" data-i18n="combo_zanzibar_kigali">Zanzibar + Kigali</h3>
+                            <p class="combo-card-desc">
+                                Tropical island paradise meets Africa's cleanest, most dynamic city. Unwind on Zanzibar's turquoise shores, then explore Kigali's vibrant culture, genocide memorial, and gorilla gateway.
+                            </p>
+                            <div class="combo-tags">
+                                <span class="combo-tag" data-i18n="combo_tag_beach">🏖️ Beach Life</span>
+                                <span class="combo-tag" data-i18n="combo_tag_culture">🏛️ Culture</span>
+                                <span class="combo-tag">🦍 Gorilla Option</span>
+                                <span class="combo-tag">🌆 City Life</span>
+                            </div>
+                            <ul class="combo-itinerary">
+                                <li><span class="combo-day-badge">Day 1–2</span> Arrive Zanzibar — Stone Town, Forodhani Night Market</li>
+                                <li><span class="combo-day-badge">Day 3–4</span> North Coast beaches — Kendwa, Nungwi, snorkeling</li>
+                                <li><span class="combo-day-badge">Day 5</span> Fly to Kigali — city tour, Kimironko Market</li>
+                                <li><span class="combo-day-badge">Day 6</span> Kigali Genocide Memorial, Inema Arts Centre</li>
+                                <li><span class="combo-day-badge">Day 7</span> Optional: gorilla trekking or depart Kigali</li>
+                            </ul>
+                            <div class="combo-price-row">
+                                <div>
+                                    <div class="combo-price-amount" data-price="950">$950</div>
+                                    <div class="combo-price-label" data-i18n="pkg_per">per person sharing</div>
+                                </div>
+                                <a href="contact.html?combo=zanzibar-kigali" class="btn-combo" data-i18n="pkg_book">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COMBO 3: Gisenyi + Mombasa -->
+                <div class="col-12 col-lg-4">
+                    <div class="combo-card">
+                        <div class="combo-card-banner" style="background-image: url('images/rwanda.jpg');">
+                            <div class="combo-card-banner-overlay"></div>
+                            <div class="combo-card-flags">🇷🇼 + 🇰🇪</div>
+                        </div>
+                        <div class="combo-card-body">
+                            <h3 class="combo-card-title" data-i18n="combo_gisenyi_mombasa">Gisenyi + Mombasa</h3>
+                            <p class="combo-card-desc">
+                                Rwanda's hidden gem on the shores of Lake Kivu, then Kenya's iconic coast. Two totally different water experiences — one freshwater volcanic lake, one warm Indian Ocean shoreline.
+                            </p>
+                            <div class="combo-tags">
+                                <span class="combo-tag" data-i18n="combo_tag_lake">🏔️ Lake Escape</span>
+                                <span class="combo-tag" data-i18n="combo_tag_beach">🏖️ Beach Life</span>
+                                <span class="combo-tag">🌋 Volcanoes</span>
+                                <span class="combo-tag">🐠 Ocean</span>
+                            </div>
+                            <ul class="combo-itinerary">
+                                <li><span class="combo-day-badge">Day 1</span> Arrive Kigali — transfer to Gisenyi / Rubavu</li>
+                                <li><span class="combo-day-badge">Day 2–3</span> Lake Kivu — kayaking, Congo Nile Trail, lakeside relaxation</li>
+                                <li><span class="combo-day-badge">Day 4</span> Fly Kigali → Mombasa — check in, Nyali Beach</li>
+                                <li><span class="combo-day-badge">Day 5–6</span> Mombasa — Old Town, Diani Beach, snorkeling</li>
+                                <li><span class="combo-day-badge">Day 7</span> Depart from Mombasa / Nairobi</li>
+                            </ul>
+                            <div class="combo-price-row">
+                                <div>
+                                    <div class="combo-price-amount" data-price="820">$820</div>
+                                    <div class="combo-price-label" data-i18n="pkg_per">per person sharing</div>
+                                </div>
+                                <a href="contact.html?combo=gisenyi-mombasa" class="btn-combo" data-i18n="pkg_book">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- What's Included Banner -->
+            <div class="best-time-bar mt-5">
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-8">
+                        <h5>✅ All Combo Packages Include</h5>
+                        <div class="row mt-3 g-2">
+                            <div class="col-6 col-md-3"><span>✓ Return flights</span></div>
+                            <div class="col-6 col-md-3"><span>✓ Accommodation</span></div>
+                            <div class="col-6 col-md-3"><span>✓ Daily breakfast</span></div>
+                            <div class="col-6 col-md-3"><span>✓ All transfers</span></div>
+                            <div class="col-6 col-md-3"><span>✓ Travel guide</span></div>
+                            <div class="col-6 col-md-3"><span>✓ 24/7 support</span></div>
+                            <div class="col-6 col-md-3"><span>✓ Entry permits</span></div>
+                            <div class="col-6 col-md-3"><span>✓ Free WiFi</span></div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 text-md-end mt-3 mt-md-0">
+                        <p class="text-white-50 small mb-2">Want a custom combo itinerary?</p>
+                        <a href="contact.html" class="btn-combo">Talk to an Expert</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <h4 class="footer-brand">🌍 Twende Roam</h4>
+                    <p class="footer-tagline" data-i18n="footer_tagline">Your trusted partner for unforgettable East African adventures.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_links">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                        <li><a href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                        <li><a href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_contact">Get In Touch</h6>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-whatsapp"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_whatsapp">WhatsApp / Chat</span>
+                                <a href="https://wa.me/254711351007" class="footer-contact-value">+254 711 351 007</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-envelope"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_email">Email Us</span>
+                                <a href="mailto:info@twenderoam.com" class="footer-contact-value">info@twenderoam.com</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">© 2026 Twende Roam. All rights reserved.</p>
+                <p><i data-i18n="footer_sub">East African Experience</i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="css/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/i18n.js"></script>
+</body>
+</html>

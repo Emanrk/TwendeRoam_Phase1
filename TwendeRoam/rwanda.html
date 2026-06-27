@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twende Roam - Rwanda</title>
+    <meta name="description" content="Rwanda travel guide — gorilla trekking, Kigali city, Lake Kivu, Gisenyi beach life. Book with Twende Roam.">
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌍 Twende Roam</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <div class="switcher-group">
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="langDropdownBtn" data-bs-toggle="dropdown">
+                            <span class="lang-flag">🇬🇧</span><span class="lang-name">English</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-lang="en"><span class="item-flag">🇬🇧</span><span class="item-label">English</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="sw"><span class="item-flag">🇰🇪</span><span class="item-label">Kiswahili</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="rw"><span class="item-flag">🇷🇼</span><span class="item-label">Kinyarwanda</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="fr"><span class="item-flag">🇫🇷</span><span class="item-label">Français</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="de"><span class="item-flag">🇩🇪</span><span class="item-label">Deutsch</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="it"><span class="item-flag">🇮🇹</span><span class="item-label">Italiano</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="es"><span class="item-flag">🇪🇸</span><span class="item-label">Español</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="pt"><span class="item-flag">🇧🇷</span><span class="item-label">Português</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ru"><span class="item-flag">🇷🇺</span><span class="item-label">Русский</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ar"><span class="item-flag">🇸🇦</span><span class="item-label">العربية</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="zh"><span class="item-flag">🇨🇳</span><span class="item-label">中文</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="currencyDropdownBtn" data-bs-toggle="dropdown">
+                            💱 <span class="currency-code">USD</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-currency="USD"><span class="item-flag">🇺🇸</span><span class="item-label">USD — US Dollar</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="EUR"><span class="item-flag">🇪🇺</span><span class="item-label">EUR — Euro</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="GBP"><span class="item-flag">🇬🇧</span><span class="item-label">GBP — British Pound</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="KES"><span class="item-flag">🇰🇪</span><span class="item-label">KES — Kenyan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="RWF"><span class="item-flag">🇷🇼</span><span class="item-label">RWF — Rwandan Franc</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="UGX"><span class="item-flag">🇺🇬</span><span class="item-label">UGX — Ugandan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="TZS"><span class="item-flag">🇹🇿</span><span class="item-label">TZS — Tanzanian Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="ZAR"><span class="item-flag">🇿🇦</span><span class="item-label">ZAR — South African Rand</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="dest-detail-hero" style="background-image: url('images/rwanda.jpg');">
+        <div class="dest-detail-overlay"></div>
+        <div class="dest-detail-title-block container">
+            <h1>🇷🇼 Rwanda</h1>
+            <p>Land of a Thousand Hills, Gorillas &amp; Lake Kivu</p>
+        </div>
+    </div>
+
+    <section class="dest-detail-section">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-12 col-lg-7">
+                    <h2 class="fw-bold mb-3">Face to Face with Giants</h2>
+                    <p class="text-muted" style="line-height:1.8;">
+                        Rwanda offers one of the most profound wildlife experiences on Earth — trekking through misty bamboo forests of Volcanoes National Park to spend an unforgettable hour with a family of endangered mountain gorillas. With fewer than 1,100 remaining in the world, this is a once-in-a-lifetime encounter.
+                    </p>
+                    <p class="text-muted" style="line-height:1.8;">
+                        Beyond the gorillas, Rwanda surprises at every turn. Kigali is one of Africa's cleanest, safest and most dynamic capitals. The shores of Lake Kivu — especially the town of Gisenyi (Rubavu) — offer a completely different Rwanda: calm blue waters, volcanic peaks, beach bars and total relaxation.
+                    </p>
+
+                    <div class="dest-highlight-grid">
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-emoji-smile-fill"></i>
+                            <h6>Gorilla Trekking</h6>
+                            <p>Volcanoes National Park — 1 hour with mountain gorilla families</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-tree-fill"></i>
+                            <h6>Nyungwe Forest</h6>
+                            <p>Canopy walk, chimpanzees & 300+ bird species</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-buildings-fill"></i>
+                            <h6>Kigali City</h6>
+                            <p>Genocide memorial, Kimironko market, rooftop bars</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-water"></i>
+                            <h6>Lake Kivu</h6>
+                            <p>Kayaking, boat tours & the Congo Nile Trail</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-moon-stars"></i>
+                            <h6>Golden Monkeys</h6>
+                            <p>Rare golden monkey tracking in the bamboo forest</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-sun-fill"></i>
+                            <h6>Gisenyi / Rubavu</h6>
+                            <p>Rwanda's lakeside beach town — sunsets over Lake Kivu</p>
+                        </div>
+                    </div>
+
+                    <!-- Gisenyi Section -->
+                    <div id="gisenyi" class="best-time-bar mt-4">
+                        <h5>🏖️ Gisenyi (Rubavu) — Rwanda's Hidden Beach</h5>
+                        <p class="text-white-50 mb-0">
+                            On the shores of Lake Kivu, Gisenyi is unlike anywhere else in Rwanda. With volcanic Mount Nyiragongo visible across the border in DRC, you can sip a cold Primus beer at a lakeside bar, kayak into the sunset, or hike the Congo Nile Trail. It's the perfect combination with a gorilla trek — 2 hours by road from Volcanoes National Park.
+                        </p>
+                    </div>
+
+                    <div class="best-time-bar mt-3">
+                        <h5>🗓️ Best Time to Visit Rwanda</h5>
+                        <p class="mb-0 text-white-50">
+                            <strong class="text-white">June – September</strong> — dry season, best for gorilla trekking and hiking.
+                            <strong class="text-white">Dec – Feb</strong> — short dry season, good visibility.
+                            Gorillas can be tracked year-round but trails are muddier in the rainy season.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-12 col-lg-5">
+                    <div class="pkg-card">
+                        <div class="pkg-header">
+                            <span class="pkg-duration">4 Days / 3 Nights</span>
+                            <h3 class="pkg-name">Rwanda Gorilla Trek</h3>
+                            <div class="pkg-price">
+                                <span class="pkg-usd" data-price="560">$560</span>
+                                <span class="pkg-per" data-i18n="pkg_per">per person sharing</span>
+                            </div>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><span class="pkg-check">✓</span> Kigali airport pickup</li>
+                            <li><span class="pkg-check">✓</span> Kigali city & memorial tour</li>
+                            <li><span class="pkg-check">✓</span> Transfer to Musanze / Volcanoes</li>
+                            <li><span class="pkg-check">✓</span> Gorilla trekking permit included</li>
+                            <li><span class="pkg-check">✓</span> 3 nights lodge accommodation</li>
+                            <li><span class="pkg-check">✓</span> All meals included</li>
+                            <li><span class="pkg-check">✓</span> Lake Kivu day trip (Gisenyi)</li>
+                        </ul>
+                        <a href="contact.html?dest=rwanda" class="btn btn-pkg-solid" data-i18n="pkg_book">Book Now</a>
+                    </div>
+
+                    <div class="mt-3 p-3 rounded" style="background:#fff8e1; border: 1px solid #f5a800;">
+                        <p class="fw-bold mb-1" style="color:#b37d00;">🏖️ Add Gisenyi + Mombasa Combo</p>
+                        <p class="small text-muted mb-2">Extend your Rwanda trip with Lake Kivu & Kenya's coast</p>
+                        <strong style="font-size:1.2rem;" data-price="820">$820</strong>
+                        <span class="text-muted small"> / person</span><br>
+                        <a href="combos.html" class="btn btn-sm btn-outline-warning mt-2">View Gisenyi + Mombasa Combo →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <h4 class="footer-brand">🌍 Twende Roam</h4>
+                    <p class="footer-tagline" data-i18n="footer_tagline">Your trusted partner for unforgettable East African adventures.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_links">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                        <li><a href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                        <li><a href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_contact">Get In Touch</h6>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-whatsapp"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_whatsapp">WhatsApp / Chat</span>
+                                <a href="https://wa.me/254711351007" class="footer-contact-value">+254 711 351 007</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-envelope"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_email">Email Us</span>
+                                <a href="mailto:info@twenderoam.com" class="footer-contact-value">info@twenderoam.com</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">© 2026 Twende Roam. All rights reserved.</p>
+                <p><i data-i18n="footer_sub">East African Experience</i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="css/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/i18n.js"></script>
+</body>
+</html>

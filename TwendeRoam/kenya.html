@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twende Roam - Kenya</title>
+    <meta name="description" content="Kenya safari travel guide — Maasai Mara, Great Migration, Big Five, hot air balloon, Maasai villages. Book with Twende Roam.">
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌍 Twende Roam</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <div class="switcher-group">
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="langDropdownBtn" data-bs-toggle="dropdown">
+                            <span class="lang-flag">🇬🇧</span><span class="lang-name">English</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-lang="en"><span class="item-flag">🇬🇧</span><span class="item-label">English</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="sw"><span class="item-flag">🇰🇪</span><span class="item-label">Kiswahili</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="rw"><span class="item-flag">🇷🇼</span><span class="item-label">Kinyarwanda</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="fr"><span class="item-flag">🇫🇷</span><span class="item-label">Français</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="de"><span class="item-flag">🇩🇪</span><span class="item-label">Deutsch</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="it"><span class="item-flag">🇮🇹</span><span class="item-label">Italiano</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="es"><span class="item-flag">🇪🇸</span><span class="item-label">Español</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="pt"><span class="item-flag">🇧🇷</span><span class="item-label">Português</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ru"><span class="item-flag">🇷🇺</span><span class="item-label">Русский</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ar"><span class="item-flag">🇸🇦</span><span class="item-label">العربية</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="zh"><span class="item-flag">🇨🇳</span><span class="item-label">中文</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="currencyDropdownBtn" data-bs-toggle="dropdown">
+                            💱 <span class="currency-code">USD</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-currency="USD"><span class="item-flag">🇺🇸</span><span class="item-label">USD — US Dollar</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="EUR"><span class="item-flag">🇪🇺</span><span class="item-label">EUR — Euro</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="GBP"><span class="item-flag">🇬🇧</span><span class="item-label">GBP — British Pound</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="KES"><span class="item-flag">🇰🇪</span><span class="item-label">KES — Kenyan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="RWF"><span class="item-flag">🇷🇼</span><span class="item-label">RWF — Rwandan Franc</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="UGX"><span class="item-flag">🇺🇬</span><span class="item-label">UGX — Ugandan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="TZS"><span class="item-flag">🇹🇿</span><span class="item-label">TZS — Tanzanian Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="ZAR"><span class="item-flag">🇿🇦</span><span class="item-label">ZAR — South African Rand</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Destination Hero -->
+    <div class="dest-detail-hero" style="background-image: url('images/kenya.jpg');">
+        <div class="dest-detail-overlay"></div>
+        <div class="dest-detail-title-block container">
+            <h1>🇰🇪 Kenya</h1>
+            <p>Home of the Great Migration &amp; the Maasai Mara</p>
+        </div>
+    </div>
+
+    <section class="dest-detail-section">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-12 col-lg-7">
+                    <h2 class="fw-bold mb-3">Where the Wild Things Roam</h2>
+                    <p class="text-muted" style="line-height:1.8;">
+                        Kenya is the heart of the African safari experience. The Maasai Mara National Reserve hosts one of nature's greatest spectacles — the Great Wildebeest Migration, where over a million wildebeest and zebra cross crocodile-infested rivers in search of greener pastures. Nowhere on Earth is this drama played out on such a scale.
+                    </p>
+                    <p class="text-muted" style="line-height:1.8;">
+                        Beyond the Mara, Kenya offers breathtaking diversity — from the snow-capped peaks of Mount Kenya to the flamingo-lined shores of Lake Nakuru, the Swahili coastline of Mombasa, and the rich Maasai culture that has thrived for centuries across the savannah.
+                    </p>
+
+                    <div class="dest-highlight-grid">
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-binoculars-fill"></i>
+                            <h6>Great Migration</h6>
+                            <p>1.5 million wildebeest crossing the Mara River — Jul to Oct</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-award-fill"></i>
+                            <h6>Big Five</h6>
+                            <p>Lion, leopard, elephant, buffalo & rhino in one park</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-wind"></i>
+                            <h6>Balloon Safari</h6>
+                            <p>Hot air balloon over the Mara at sunrise — unforgettable</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-people-fill"></i>
+                            <h6>Maasai Culture</h6>
+                            <p>Visit a traditional boma, meet the warriors, learn the dances</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-flower1"></i>
+                            <h6>Lake Nakuru</h6>
+                            <p>Thousands of flamingos + rhino sanctuary</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <h6>Amboseli</h6>
+                            <p>Elephants with Mt. Kilimanjaro as your backdrop</p>
+                        </div>
+                    </div>
+
+                    <div class="best-time-bar">
+                        <h5>🗓️ Best Time to Visit Kenya</h5>
+                        <p class="mb-0 text-white-50">
+                            <strong class="text-white">July – October</strong> — peak migration season, dry & sunny.
+                            <strong class="text-white">Jan – Feb</strong> — great game viewing, fewer crowds, lower prices.
+                            Avoid April–June (long rains).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-12 col-lg-5">
+                    <div class="pkg-card">
+                        <div class="pkg-header">
+                            <span class="pkg-duration">4 Days / 3 Nights</span>
+                            <h3 class="pkg-name">Maasai Mara Safari</h3>
+                            <div class="pkg-price">
+                                <span class="pkg-usd" data-price="480">$480</span>
+                                <span class="pkg-per" data-i18n="pkg_per">per person sharing</span>
+                            </div>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><span class="pkg-check">✓</span> Nairobi pickup & drop-off</li>
+                            <li><span class="pkg-check">✓</span> 3 nights safari lodge / tented camp</li>
+                            <li><span class="pkg-check">✓</span> 3 full-day game drives</li>
+                            <li><span class="pkg-check">✓</span> All meals included</li>
+                            <li><span class="pkg-check">✓</span> Park & conservancy fees</li>
+                            <li><span class="pkg-check">✓</span> Maasai village visit</li>
+                            <li><span class="pkg-check">✓</span> Professional safari guide</li>
+                        </ul>
+                        <a href="contact.html?dest=kenya" class="btn btn-pkg-solid" data-i18n="pkg_book">Book Now</a>
+                    </div>
+
+                    <div class="mt-3 p-3 rounded" style="background:#fff8e1; border: 1px solid #f5a800;">
+                        <p class="fw-bold mb-1" style="color:#b37d00;">🦍 Add Rwanda Gorillas</p>
+                        <p class="small text-muted mb-2">Combine Kenya safari with Rwanda gorilla trekking in our Adventurer package</p>
+                        <strong style="font-size:1.2rem;" data-price="680">$680</strong>
+                        <span class="text-muted small"> / person</span><br>
+                        <a href="packages.html" class="btn btn-sm btn-outline-warning mt-2">View Adventurer Package →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <h4 class="footer-brand">🌍 Twende Roam</h4>
+                    <p class="footer-tagline" data-i18n="footer_tagline">Your trusted partner for unforgettable East African adventures.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_links">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                        <li><a href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                        <li><a href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_contact">Get In Touch</h6>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-whatsapp"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_whatsapp">WhatsApp / Chat</span>
+                                <a href="https://wa.me/254711351007" class="footer-contact-value">+254 711 351 007</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-envelope"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_email">Email Us</span>
+                                <a href="mailto:info@twenderoam.com" class="footer-contact-value">info@twenderoam.com</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">© 2026 Twende Roam. All rights reserved.</p>
+                <p><i data-i18n="footer_sub">East African Experience</i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="css/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/i18n.js"></script>
+</body>
+</html>

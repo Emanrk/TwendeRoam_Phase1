@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twende Roam - Zanzibar</title>
+    <meta name="description" content="Zanzibar travel guide — Stone Town, Nungwi beach, spice tours, snorkeling, dhow cruises. Book with Twende Roam.">
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🌍 Twende Roam</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <div class="switcher-group">
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="langDropdownBtn" data-bs-toggle="dropdown">
+                            <span class="lang-flag">🇬🇧</span><span class="lang-name">English</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-lang="en"><span class="item-flag">🇬🇧</span><span class="item-label">English</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="sw"><span class="item-flag">🇰🇪</span><span class="item-label">Kiswahili</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="rw"><span class="item-flag">🇷🇼</span><span class="item-label">Kinyarwanda</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="fr"><span class="item-flag">🇫🇷</span><span class="item-label">Français</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="de"><span class="item-flag">🇩🇪</span><span class="item-label">Deutsch</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="it"><span class="item-flag">🇮🇹</span><span class="item-label">Italiano</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="es"><span class="item-flag">🇪🇸</span><span class="item-label">Español</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="pt"><span class="item-flag">🇧🇷</span><span class="item-label">Português</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ru"><span class="item-flag">🇷🇺</span><span class="item-label">Русский</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ar"><span class="item-flag">🇸🇦</span><span class="item-label">العربية</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="zh"><span class="item-flag">🇨🇳</span><span class="item-label">中文</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="switcher-btn dropdown-toggle" id="currencyDropdownBtn" data-bs-toggle="dropdown">
+                            💱 <span class="currency-code">USD</span>
+                        </button>
+                        <ul class="dropdown-menu switcher-dropdown">
+                            <li><a class="dropdown-item" href="#" data-currency="USD"><span class="item-flag">🇺🇸</span><span class="item-label">USD — US Dollar</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="EUR"><span class="item-flag">🇪🇺</span><span class="item-label">EUR — Euro</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="GBP"><span class="item-flag">🇬🇧</span><span class="item-label">GBP — British Pound</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="KES"><span class="item-flag">🇰🇪</span><span class="item-label">KES — Kenyan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="RWF"><span class="item-flag">🇷🇼</span><span class="item-label">RWF — Rwandan Franc</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="UGX"><span class="item-flag">🇺🇬</span><span class="item-label">UGX — Ugandan Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="TZS"><span class="item-flag">🇹🇿</span><span class="item-label">TZS — Tanzanian Shilling</span></a></li>
+                            <li><a class="dropdown-item" href="#" data-currency="ZAR"><span class="item-flag">🇿🇦</span><span class="item-label">ZAR — South African Rand</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Destination Hero -->
+    <div class="dest-detail-hero" style="background-image: url('images/zanzibar.jpg');">
+        <div class="dest-detail-overlay"></div>
+        <div class="dest-detail-title-block container">
+            <h1>🇹🇿 Zanzibar</h1>
+            <p data-i18n="dest_zanzibar_desc">Relax on white sand beaches, explore Stone Town, and snorkel in crystal-clear Indian Ocean waters.</p>
+        </div>
+    </div>
+
+    <section class="dest-detail-section">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-12 col-lg-7">
+                    <h2 class="fw-bold mb-3">Paradise on the Indian Ocean</h2>
+                    <p class="text-muted" style="line-height:1.8;">
+                        Zanzibar is the jewel of the East African coast — a historic Spice Island where Arab traders, Portuguese explorers, and Swahili culture have blended over centuries into something truly unique. The result is Stone Town, a UNESCO World Heritage Site of winding alleyways, ornately carved wooden doors, and the scent of cloves and cinnamon drifting through the air.
+                    </p>
+                    <p class="text-muted" style="line-height:1.8;">
+                        But Zanzibar is equally famous for its beaches. The north coast around Nungwi and Kendwa offers calm, clear turquoise water perfect for swimming year-round. The east coast at Paje is the kite surfing capital of the Indian Ocean. And beneath the water at Mnemba Atoll, a vibrant coral reef world awaits divers and snorkelers.
+                    </p>
+
+                    <div class="dest-highlight-grid">
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-building-fill"></i>
+                            <h6>Stone Town</h6>
+                            <p>UNESCO World Heritage Site — spice markets, carved doors & history</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-tsunami"></i>
+                            <h6>Nungwi Beach</h6>
+                            <p>North coast paradise — calm, clear water perfect year-round</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-globe-americas"></i>
+                            <h6>Mnemba Atoll</h6>
+                            <p>World-class snorkeling & diving in protected coral reef</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-flower2"></i>
+                            <h6>Spice Farm Tour</h6>
+                            <p>Cloves, vanilla, cardamom — the original Spice Island experience</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-moon-stars-fill"></i>
+                            <h6>Dhow Cruise</h6>
+                            <p>Sunset sailing on a traditional wooden dhow with fresh seafood</p>
+                        </div>
+                        <div class="dest-highlight-card">
+                            <i class="bi bi-wind"></i>
+                            <h6>Paje Beach</h6>
+                            <p>East coast kite surfing hub — consistent winds, shallow lagoons</p>
+                        </div>
+                    </div>
+
+                    <div class="best-time-bar">
+                        <h5>🗓️ Best Time to Visit Zanzibar</h5>
+                        <p class="mb-0 text-white-50">
+                            <strong class="text-white">Jun – Oct</strong> — dry & sunny, best for snorkeling & diving.
+                            <strong class="text-white">Dec – Feb</strong> — hot season, great beach weather, fewer crowds.
+                            Avoid April–May (long rains) and November (short rains).
+                            Water temperature stays at 25–29°C year-round. 🌊
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-12 col-lg-5">
+                    <div class="pkg-card">
+                        <div class="pkg-header">
+                            <span class="pkg-duration">5 Days / 4 Nights</span>
+                            <h3 class="pkg-name">Zanzibar Beach Escape</h3>
+                            <div class="pkg-price">
+                                <span class="pkg-usd" data-price="520">$520</span>
+                                <span class="pkg-per" data-i18n="pkg_per">per person sharing</span>
+                            </div>
+                        </div>
+                        <ul class="pkg-features">
+                            <li><span class="pkg-check">✓</span> Airport transfers included</li>
+                            <li><span class="pkg-check">✓</span> 2 nights Stone Town boutique hotel</li>
+                            <li><span class="pkg-check">✓</span> 2 nights Nungwi beach resort</li>
+                            <li><span class="pkg-check">✓</span> Stone Town guided walking tour</li>
+                            <li><span class="pkg-check">✓</span> Spice farm tour</li>
+                            <li><span class="pkg-check">✓</span> Mnemba Atoll snorkeling trip</li>
+                            <li><span class="pkg-check">✓</span> Sunset dhow cruise with dinner</li>
+                            <li><span class="pkg-check">✓</span> Daily breakfast included</li>
+                        </ul>
+                        <a href="contact.html?dest=zanzibar" class="btn btn-pkg-solid" data-i18n="pkg_book">Book Now</a>
+                    </div>
+
+                    <div class="mt-3 p-3 rounded" style="background:#fff8e1; border: 1px solid #f5a800;">
+                        <p class="fw-bold mb-1" style="color:#b37d00;">🔗 Combine with Mombasa or Kigali!</p>
+                        <p class="small text-muted mb-2">Extend your Indian Ocean trip with our popular combo packages</p>
+                        <a href="combos.html" class="btn btn-sm btn-outline-warning mt-1">Mombasa + Zanzibar →</a>
+                        <a href="combos.html" class="btn btn-sm btn-outline-warning mt-1 ms-1">Zanzibar + Kigali →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <h4 class="footer-brand">🌍 Twende Roam</h4>
+                    <p class="footer-tagline" data-i18n="footer_tagline">Your trusted partner for unforgettable East African adventures.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_links">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="destinations.html" data-i18n="nav_destinations">Destinations</a></li>
+                        <li><a href="packages.html" data-i18n="nav_packages">Packages</a></li>
+                        <li><a href="combos.html" data-i18n="nav_combos">Combo Trips</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading" data-i18n="footer_contact">Get In Touch</h6>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-whatsapp"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_whatsapp">WhatsApp / Chat</span>
+                                <a href="https://wa.me/254711351007" class="footer-contact-value">+254 711 351 007</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-envelope"></i></span>
+                            <div>
+                                <span class="footer-contact-label" data-i18n="footer_email">Email Us</span>
+                                <a href="mailto:info@twenderoam.com" class="footer-contact-value">info@twenderoam.com</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">© 2026 Twende Roam. All rights reserved.</p>
+                <p><i data-i18n="footer_sub">East African Experience</i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="css/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/i18n.js"></script>
+</body>
+</html>
